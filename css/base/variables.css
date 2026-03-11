@@ -1,0 +1,16 @@
+:root {
+  --font-primary: "Open Sans", sans-serif;
+  --font-secondary: "Roboto", sans-serif;
+  --font-tertiary: "Oswald", sans-serif;
+  --font-fourth: "Inter", sans-serif;
+
+  /* Colors */
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-text-primary: #272a33;
+  --color-text-secondary: #6c757d;
+  --color-accent: #4a6cf7;
+  --color-bg-primary: #f8f9fa;
+  --color-bg-secondary: #ffffff;
+  --color-border: #dee2e6;
+}

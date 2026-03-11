@@ -1,0 +1,14 @@
+/* Base */
+@import url('base/fonts.css');
+@import url('base/variables.css');
+@import url('base/reset.css');
+
+/* Layout */
+@import url('layout/main.css');
+@import url('layout/header.css');
+@import url('layout/footer.css');
+
+/* Components */
+@import url('components/burger.css');
+@import url('components/special-offers.css');
+@import url('components/about.css');

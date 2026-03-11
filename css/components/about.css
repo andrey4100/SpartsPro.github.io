@@ -1,0 +1,156 @@
+.about {
+  width: 100%;
+  padding-bottom: 50px;
+}
+
+.about__title {
+  font-family: var(--font-secondary);
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 135%;
+  text-transform: uppercase;
+  color: var(--color-text-primary);
+  padding-bottom: 30px;
+}
+
+.about__content {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 705px));
+  gap: 30px;
+  justify-content: center;
+}
+
+.about__images {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.about__img--big {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.about__img-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.about__img-row img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.about__info {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  max-width: 705px;
+}
+
+.about__lead {
+  font-family: var(--font-family);
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 150%;
+  color: #272a33;
+  margin-bottom: 20px;
+}
+
+.about__list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.about__item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 16px;
+  line-height: 150%;
+}
+
+.about__item svg {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.about__text {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 150%;
+  color: #272a33;
+  margin-bottom: 25px;
+}
+
+@media (max-width: 1440px) {
+  .about__info {
+    max-width: 540px;
+  }
+  .about__images {
+    gap: 25px;
+  }
+  .about__img-row {
+    gap: 25px;
+  }
+}
+
+@media (max-width: 1160px) {
+  .about__content {
+    grid-template-columns: 1fr;
+  }
+  .about__info {
+    max-width: 768px;
+  }
+  .about__list {
+    max-width: 760px;
+  }
+  .about__title {
+    font-size: 30px;
+  }
+  .about__images {
+    gap: 30px;
+  }
+  .about__img-row {
+    gap: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .about__title {
+    font-size: 20px;
+  }
+  .about__info {
+    max-width: 550px;
+  }
+  .about__images {
+    gap: 25px;
+  }
+  .about__img-row {
+    gap: 25px;
+  }
+}
+
+@media (max-width: 576px) {
+  .about__title {
+    padding-bottom: 20px;
+  }
+  .about__content {
+    gap: 20px;
+  }
+  .about__images {
+    gap: 15px;
+  }
+  .about__img-row {
+    gap: 15px;
+  }
+}

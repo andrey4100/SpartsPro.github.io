@@ -1,0 +1,76 @@
+.btn-base {
+  width: 159px;
+  height: 46px;
+  border-radius: 8px;
+  background: var(--color-text-primary);
+  color: var(--color-white);
+  font-size: 18px;
+  line-height: 145%;
+  font-family: var(--font-primary);
+  cursor: pointer;
+  border: none;
+  padding: 8px 30px 8px;
+  transition: background-color 0.2s ease;
+}
+
+.btn-base:hover {
+  background-color: #ee753e;
+}
+
+body {
+  font-family: var(--font-primary);
+  font-weight: 400;
+  font-size: 16px;
+  color: var(--color-text-primary);
+  background-color: var(--color-bg-secondary);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main {
+  flex: 1;
+}
+
+.container {
+  max-width: 1480px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 1440px) {
+  .container {
+    max-width: 1440px;
+    padding: 0 140px;
+  }
+}
+
+@media (max-width: 1160px) {
+  .container {
+    max-width: 1160px;
+    padding: 0 196px;
+  }
+}
+
+@media (max-width: 936px) {
+  .container {
+    max-width: 768px;
+    padding: 0 96px;
+  }
+}
+
+@media (max-width: 576px) {
+  .container {
+    max-width: 576px;
+    padding: 0 108px;
+  }
+}
+
+@media (max-width: 534px) {
+  .container {
+    max-width: 390px;
+    padding: 0 15px;
+  }
+}

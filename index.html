@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Шапка проекта</title>
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+    <!-- Шапка -->
+    <header class="header" role="banner">
+      <div class="container header__container">
+        <div class="header__logo">
+          <a href="/" class="header__logo-link">
+            <img
+              class="header__logo-img"
+              src="assets/images/logo.png"
+              alt="Логотип компании SpartsPro - ведущий поставщик автозапчастей"
+              width="210"
+              height="80"
+              class="header__logo-img"
+            />
+          </a>
+        </div>
+        <nav class="header__menu" role="navigation" aria-label="Основное меню">
+          <ul class="header__menu-list">
+            <li class="header__menu-item">
+              <a href="#" class="header__menu-link">Главная</a>
+            </li>
+            <li class="header__menu-item">
+              <a href="#" class="header__menu-link">Каталог</a>
+            </li>
+            <li class="header__menu-item">
+              <a href="#" class="header__menu-link">О компании</a>
+            </li>
+            <li class="header__menu-item">
+              <a href="#" class="header__menu-link">Оплата и доставка</a>
+            </li>
+            <li class="header__menu-item">
+              <a href="#" class="header__menu-link">Контакты</a>
+            </li>
+          </ul>
+        </nav>
+
+        <button class="burger" id="burger-open" aria-label="Открыть меню">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Mobile-menu -->
+    <div class="mobile-menu" id="mobile-menu">
+      <div class="container">
+        <div class="mobile-menu__header">
+          <div class="header__logo">
+            <a href="/" class="header__logo-link">
+              <a href="/" class="header__logo-link">
+                <img
+                  src="assets/images/logo.png"
+                  alt="Логотип"
+                  width="210"
+                  height="80"
+                  class="header__logo-img"
+                />
+              </a>
+            </a>
+          </div>
+          <button
+            class="burger-close"
+            id="burger-close"
+            aria-label="Закрыть меню"
+          >
+            <div class="close-icon"></div>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-menu__divider"></div>
+
+      <nav class="mobile-menu__nav">
+        <div class="container">
+          <ul class="mobile-menu__list">
+            <li class="mobile-menu__item">
+              <a href="#" class="mobile-menu__link">Главная</a>
+            </li>
+            <li class="mobile-menu__item">
+              <a href="#" class="mobile-menu__link">Каталог</a>
+            </li>
+            <li class="mobile-menu__item">
+              <a href="#" class="mobile-menu__link">О компании</a>
+            </li>
+            <li class="mobile-menu__item">
+              <a href="#" class="mobile-menu__link">Оплата и доставка</a>
+            </li>
+            <li class="mobile-menu__item">
+              <a href="#" class="mobile-menu__link">Контакты</a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+
+    <!-- Основной контент -->
+    <main class="main">
+      <div class="container">
+        <!-- Спецпредложения -->
+        <section class="special-offers">
+          <div class="special-offers__header">
+            <h2 class="special-offers__title">Рекомендуемое оборудование</h2>
+          </div>
+
+          <div class="special-offers__container">
+            <div class="special-offers__card">
+              <div class="special-offers__image">
+                <img
+                  src="assets/images/cable_1_5.png"
+                  alt="Стальной канат для лифта GRS 9X21F(9Х17)-IWRC 1570"
+                />
+              </div>
+              <div class="special-offers__description">
+                <h3 class="special-offers__item-name">
+                  Стальной канат для лифта GRS 9X21F(9Х17)-IWRC 1570
+                </h3>
+                <div class="special-offers__availability">
+                  <svg
+                    width="14"
+                    height="14"
+                    viewBox="0 0 14 14"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <rect width="14" height="14" rx="7" fill="#4FCF36" />
+                    <path
+                      d="M4 6.33333L6.21053 9L10 5"
+                      stroke="white"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                  <span>В наличии 50 м.</span>
+                </div>
+                <button class="btn-base btn--adaptive">Подробнее</button>
+              </div>
+            </div>
+
+            <div class="special-offers__card">
+              <div class="special-offers__image">
+                <img
+                  src="assets/images/belt_12_5.png"
+                  alt="Стальной канат для лифта GRS 9X21F(9Х17)-IWRC 1570"
+                />
+              </div>
+              <div class="special-offers__description">
+                <h3 class="special-offers__item-name">
+                  Стальной канат для лифта GRS 9X21F(9Х17)-IWRC 1570
+                </h3>
+                <div class="special-offers__availability">
+                  <svg
+                    width="14"
+                    height="14"
+                    viewBox="0 0 14 14"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <rect width="14" height="14" rx="7" fill="#ee753e" />
+                    <path
+                      d="M4 6.33333L6.21053 9L10 5"
+                      stroke="white"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                  <span>Под заказ</span>
+                </div>
+                <button class="btn-base btn--adaptive">Подробнее</button>
+              </div>
+            </div>
+
+            <div class="special-offers__card">
+              <div class="special-offers__image">
+                <img
+                  src="assets/images/cable_6_6.png"
+                  alt="Стальной канат для лифта GRS 9X21F(9Х17)-IWRC 1570"
+                />
+              </div>
+              <div class="special-offers__description">
+                <h3 class="special-offers__item-name">
+                  Стальной канат для лифта GRS 9X21F(9Х17)-IWRC 1570
+                </h3>
+                <div class="special-offers__availability">
+                  <svg
+                    width="14"
+                    height="14"
+                    viewBox="0 0 14 14"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <rect width="14" height="14" rx="7" fill="#4FCF36" />
+                    <path
+                      d="M4 6.33333L6.21053 9L10 5"
+                      stroke="white"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                  <span>В наличии 50 м.</span>
+                </div>
+                <button class="btn-base btn--adaptive">Подробнее</button>
+              </div>
+            </div>
+
+            <div class="special-offers__card">
+              <div class="special-offers__image">
+                <img
+                  src="assets/images/cable_1_5.png"
+                  alt="Стальной канат для лифта GRS 9X21F(9Х17)-IWRC 1570"
+                />
+              </div>
+              <div class="special-offers__description">
+                <h3 class="special-offers__item-name">
+                  Стальной канат для лифта GRS 9X21F(9Х17)-IWRC 1570
+                </h3>
+                <div class="special-offers__availability">
+                  <svg
+                    width="14"
+                    height="14"
+                    viewBox="0 0 14 14"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <rect width="14" height="14" rx="7" fill="#4FCF36" />
+                    <path
+                      d="M4 6.33333L6.21053 9L10 5"
+                      stroke="white"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                  <span>В наличии 50 м.</span>
+                </div>
+                <button class="btn-base btn--adaptive">Подробнее</button>
+              </div>
+            </div>
+
+            <div class="special-offers__card">
+              <div class="special-offers__image">
+                <img
+                  src="assets/images/cable_4_8.png"
+                  alt="Стальной канат для лифта GRS 9X21F(9Х17)-IWRC 1570"
+                />
+              </div>
+              <div class="special-offers__description">
+                <h3 class="special-offers__item-name">
+                  Стальной канат для лифта GRS 9X21F(9Х17)-IWRC 1570
+                </h3>
+                <div class="special-offers__availability">
+                  <svg
+                    width="14"
+                    height="14"
+                    viewBox="0 0 14 14"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <rect width="14" height="14" rx="7" fill="#4FCF36" />
+                    <path
+                      d="M4 6.33333L6.21053 9L10 5"
+                      stroke="white"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                  <span>В наличии 50 м.</span>
+                </div>
+                <button class="btn-base">Подробнее</button>
+              </div>
+            </div>
+
+            <div class="special-offers__card">
+              <div class="special-offers__image">
+                <img
+                  src="assets/images/belt_8_6.png"
+                  alt="Стальной канат для лифта GRS 9X21F(9Х17)-IWRC 1570"
+                />
+              </div>
+              <div class="special-offers__description">
+                <h3 class="special-offers__item-name">
+                  Стальной канат для лифта GRS 9X21F(9Х17)-IWRC 1570
+                </h3>
+                <div class="special-offers__availability">
+                  <svg
+                    width="14"
+                    height="14"
+                    viewBox="0 0 14 14"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <rect width="14" height="14" rx="7" fill="#4FCF36" />
+                    <path
+                      d="M4 6.33333L6.21053 9L10 5"
+                      stroke="white"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                  <span>В наличии 50 м.</span>
+                </div>
+                <button class="btn-base">Подробнее</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="special-offers__footer">
+            <button class="special-offers__catalog-btn">
+              Перейти в каталог
+            </button>
+          </div>
+        </section>
+
+        <!-- О компании -->
+        <section class="about">
+          <h2 class="about__title">О компании</h2>
+          <div class="about__content">
+            <div class="about__images">
+              <img
+                src="assets/images/about_big.jpg"
+                alt=""
+                class="about__img about__img--big"
+              />
+              <div class="about__img-row">
+                <img
+                  src="assets/images/about_small_1.jpg"
+                  alt=""
+                  class="about__img"
+                />
+                <img
+                  src="assets/images/about_small_2.jpg"
+                  alt=""
+                  class="about__img"
+                />
+              </div>
+            </div>
+            <div class="about__info">
+              <p class="about__lead">
+                Компания «SPARTSPRO» специализируется на поставках лифтового
+                оборудования, комплектующих и запчастей для лифтов и эскалаторов
+                ведущих мировых и российских производителей.
+              </p>
+              <ul class="about__list">
+                <li class="about__item">
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <rect width="24" height="24" rx="12" fill="#EE753E" />
+                    <path
+                      d="M6 11.7647L10.1538 16L18 8"
+                      stroke="white"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                  <span
+                    >Гарантия качества – работаем только с проверенными
+                    производителями.</span
+                  >
+                </li>
+                <li class="about__item">
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <rect width="24" height="24" rx="12" fill="#EE753E" />
+                    <path
+                      d="M6 11.7647L10.1538 16L18 8"
+                      stroke="white"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                  <span
+                    >Собственный склад – более 30 000 наименований в наличии для
+                    оперативных отгрузок.</span
+                  >
+                </li>
+                <li class="about__item">
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <rect width="24" height="24" rx="12" fill="#EE753E" />
+                    <path
+                      d="M6 11.7647L10.1538 16L18 8"
+                      stroke="white"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                  <span
+                    >Соблюдение сроков – приоритет компании: быстрая обработка
+                    заказов и доставка без задержек.</span
+                  >
+                </li>
+              </ul>
+              <p class="about__text">
+                Мы обеспечиваем бесперебойные поставки для ваших проектов.
+                Оставьте заявку – и получите коммерческое предложение в
+                кратчайшие сроки!
+              </p>
+              <button class="btn-base">Подробнее</button>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Футер -->
+    <footer class="footer">
+      <div class="container">&copy; 2026 SPARTSPRO</div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

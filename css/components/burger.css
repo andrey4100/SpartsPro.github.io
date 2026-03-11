@@ -1,0 +1,136 @@
+/* Кнопка бургер */
+.burger {
+  display: none;
+  width: 50px;
+  height: 50px;
+  background-color: #ffffff;
+  border: 1px solid #272a33;
+  border-radius: 8px;
+  position: relative;
+  cursor: pointer;
+  padding: 0;
+}
+
+.burger span {
+  position: absolute;
+  width: 24px;
+  height: 2px;
+  background-color: #272a33;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.burger span:nth-child(1) {
+  top: 16px;
+}
+.burger span:nth-child(2) {
+  top: 24px;
+}
+.burger span:nth-child(3) {
+  top: 32px;
+}
+
+/* Кнопка закрытия */
+.burger-close {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 50px;
+  height: 50px;
+  background-color: #ffffff;
+  border: 1px solid #272a33;
+  border-radius: 8px;
+  cursor: pointer;
+  padding: 0;
+  position: relative;
+}
+
+.close-icon {
+  position: relative;
+  width: 23px;
+  height: 23px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.close-icon::before,
+.close-icon::after {
+  content: "";
+  position: absolute;
+  width: 23px;
+  height: 2px;
+  background-color: #272a33;
+  border-radius: 100px;
+}
+
+.close-icon::before {
+  transform: rotate(45deg);
+}
+
+.close-icon::after {
+  transform: rotate(-45deg);
+}
+
+/* Панель мобильного меню */
+.mobile-menu {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 100%;
+  height: 100vh;
+  background-color: #fff;
+  z-index: 1000;
+  transition: right 0.4s ease;
+  overflow-y: auto;
+}
+
+.mobile-menu.is-open {
+  right: 0;
+}
+
+.mobile-menu__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.mobile-menu__divider {
+  border-bottom: 1px solid #eaeff4;
+  width: 100%;
+  max-width: 1160px;
+  margin: 0 auto;
+}
+
+.mobile-menu__list {
+  max-width: 768px;
+}
+
+.mobile-menu__item {
+  border-bottom: 1px solid #d5dfe9;
+  height: 64px;
+  display: flex;
+  align-items: center;
+}
+
+.mobile-menu__link {
+  font-family: var(--font-primary);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 150%;
+  text-transform: uppercase;
+  color: #272a33;
+  text-decoration: none;
+  width: 100%;
+  padding: 20px 0;
+}
+
+body.stop-scroll {
+  overflow: hidden;
+}
+
+@media (max-width: 1160px) {
+  .burger {
+    display: block;
+  }
+}
